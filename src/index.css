@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Fraunces", Georgia, Cambria, serif;
+  --font-sans: "Manrope", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "Space Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-ivory: #F7F4EE;
+  --color-limestone: #EBE6DF;
+  --color-obsidian: #0F0E0D;
+  --color-charcoal: #1A1816;
+  --color-stone-muted: #726B62;
+  --color-timber: #8C6A4A;
+  --color-brass: #B69156;
+  --color-indigo-dye: #1E3A5F;
+  --color-sienna: #9A3412;
+  --color-conservatory: #1F4E3D;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #0F0E0D;
+    color: #1A1816;
+  }
+
+  h1, h2, h3, .font-editorial {
+    font-family: var(--font-serif);
+    font-variation-settings: "opsz" 72;
+    font-weight: 400;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+
+  button, a, input, select, textarea {
+    outline-color: #B69156;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.hairline-dark {
+  border-color: rgba(247, 244, 238, 0.14);
+}
+
+.hairline-light {
+  border-color: rgba(26, 24, 22, 0.12);
+}
+
+/* Custom architectural scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0F0E0D;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #5C554D;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B69156;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

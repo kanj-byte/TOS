@@ -1,0 +1,6 @@
+{
+  "name": "Wonder Room",
+  "description": "Imagination Has No Fixed Shape. An immersive multidisciplinary design and making laboratory spanning Space, Object, Textile & Wear, Art, and Living Systems.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
